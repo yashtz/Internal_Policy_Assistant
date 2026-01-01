@@ -1,0 +1,9 @@
+streamlit
+pdfplumber
+pandas
+numpy
+torch
+sentence-transformers==2.6.1
+transformers==4.38.2
+openai
+pyarrow
